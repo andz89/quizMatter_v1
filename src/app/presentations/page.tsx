@@ -67,7 +67,6 @@ export default async function AllPresentationsPage() {
         <header className="mb-6 flex flex-wrap items-center gap-4">
           <div className="mr-auto">
             <h1 className="text-2xl font-extrabold text-text-primary">All my presentations</h1>
-            <p className="mt-1 text-sm text-text-secondary">Your saved presentations, and the ones Claude sent you.</p>
           </div>
           <NewPresentationButton author={account.displayName} />
         </header>
